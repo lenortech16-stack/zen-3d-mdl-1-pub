@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Enclave 3D",
+  "description": "Interactive 3D residential land layout explorer with orbit view, first-person walking mode, plot inspection, and custom lighting and shadows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
